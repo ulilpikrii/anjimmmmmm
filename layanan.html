@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services - PT Evolution Karya Lintas Data</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#43474f",
+                    "primary-fixed": "#d5e3ff",
+                    "surface": "#fcf9f8",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "primary": "#001e40",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#e5e2e1",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#fd8b00",
+                    "on-secondary-container": "#603100",
+                    "inverse-on-surface": "#f3f0ef",
+                    "surface-container": "#f0eded",
+                    "surface-tint": "#3a5f94",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-dim": "#dcd9d9",
+                    "on-tertiary-fixed": "#410001",
+                    "surface-variant": "#e5e2e1",
+                    "on-background": "#1c1b1b",
+                    "secondary-fixed-dim": "#ffb77d",
+                    "on-primary-container": "#799dd6",
+                    "secondary-fixed": "#ffdcc3",
+                    "primary-container": "#003366",
+                    "primary-fixed-dim": "#a7c8ff",
+                    "surface-bright": "#fcf9f8",
+                    "outline": "#737780",
+                    "tertiary-container": "#6e0003",
+                    "tertiary": "#460001",
+                    "on-secondary-fixed": "#2f1500",
+                    "on-tertiary-container": "#ff6d5d",
+                    "inverse-primary": "#a7c8ff",
+                    "secondary": "#904d00",
+                    "inverse-surface": "#313030",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-surface": "#1c1b1b",
+                    "on-primary-fixed-variant": "#1f477b",
+                    "tertiary-fixed": "#ffdad5",
+                    "on-primary-fixed": "#001b3c",
+                    "on-tertiary-fixed-variant": "#930006",
+                    "outline-variant": "#c3c6d1",
+                    "tertiary-fixed-dim": "#ffb4aa",
+                    "background": "#fcf9f8",
+                    "on-secondary-fixed-variant": "#6e3900",
+                    "surface-container-high": "#eae7e7",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "40px",
+                    "container-max": "1280px",
+                    "xxl": "64px",
+                    "gutter": "24px",
+                    "lg": "24px",
+                    "xs": "4px",
+                    "sm": "8px",
+                    "unit": "4px",
+                    "md": "16px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Space Grotesk"],
+                    "display-lg": ["Space Grotesk"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Space Grotesk"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/90 backdrop-blur-md dark:bg-surface-dim/90 border-b border-outline-variant/30 dark:border-outline/20 shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-sm">
+<img alt="Evolution Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAICw4FKTmCqfvwuT4Am9bJrejW1FO0FSIrrrirYQ6lWwiNdi19PwC7zIZMSKmVp_9b_HzGWpigSUbLWi9kbhP4GQEbQvMUbIG-Z7z4oDFK6y9opBKQfAIsBaBJA2cWg3NeQhlkwubkPxceSrMySNgenJmbUDtxaQy3a8Olc6QmQQhTKnDwarRyNlUbbAiECxhMITuaWheI29TtWA_Tl6Vpmg5fMo1JM2_Mdyzp-aSvYDQnRUMLZg80TsgpdCC4y3fKYoOLY4ggSQCZ"/>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Evolution</span>
+</div>
+<div class="hidden md:flex gap-lg items-center font-body-md text-body-md tracking-tight">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="about.html">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="visi.html">Visi Misi</a>
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-secondary-container pb-1 hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="layanan.html">Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-sm">
+<a href="https://wa.me/6281515947597" target="_blank" class="hidden md:inline-block bg-secondary-container text-on-secondary-container px-lg py-sm rounded-full font-label-md hover:scale-95 transition-all duration-200 shadow-md">
+                Order Now
+            </a>
+<button id="hamburger-btn" class="hamburger-btn md:hidden" aria-label="Menu">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Mobile Menu -->
+<div id="mobile-nav" class="mobile-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="visi.html">Visi Misi</a>
+<a href="layanan.html" class="mobile-active">Services</a>
+<a href="contact.html">Contact</a>
+<a href="https://wa.me/6281515947597" target="_blank" class="mobile-cta">Order Now</a>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative py-xxl px-gutter max-w-container-max mx-auto text-center overflow-hidden">
+<div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_50%_50%,rgba(213,227,255,0.4)_0%,transparent_70%)]"></div>
+<h1 class="font-display-lg text-display-lg text-primary mb-md">Koneksi Tanpa Batas untuk<br/>Masa Depan Digital Anda</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-xl">
+                Kami menyediakan layanan internet ultra-cepat dengan infrastruktur serat optik tercanggih untuk mendukung kebutuhan rumah tangga hingga bisnis skala besar di Ngimbang.
+            </p>
+</section>
+<!-- Pricing Section -->
+<section class="py-xxl px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
+<!-- Paket Rumah -->
+<div class="bg-surface-container-lowest p-xl rounded-xl border border-outline-variant/30 flex flex-col shadow-[0px_4px_12px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_24px_rgba(0,30,64,0.1)] transition-all duration-300">
+<div class="mb-lg">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-md text-primary">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-xs">Paket Rumah</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Koneksi stabil untuk seluruh anggota keluarga.</p>
+</div>
+<div class="mb-xl">
+<div class="flex items-baseline gap-xs mb-sm">
+<span class="font-display-lg text-display-lg text-primary">20</span>
+<span class="bg-secondary-container/20 text-secondary font-label-md px-sm py-1 rounded-full">Mbps</span>
+</div>
+<ul class="space-y-md">
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Unlimited Data</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Bebas FUP</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Cocok untuk 3-5 Perangkat</span>
+</li>
+</ul>
+</div>
+<a href="https://wa.me/6281515947597?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%20Rumah%2020Mbps" target="_blank" class="mt-auto w-full py-md px-lg bg-primary text-on-primary rounded-lg font-label-md hover:bg-primary-container transition-colors block text-center">
+                        Pesan Sekarang
+                    </a>
+</div>
+<!-- Paket Bisnis (Recommended) -->
+<div class="relative bg-surface-container-lowest p-xl rounded-xl border-t-4 border-secondary-container flex flex-col shadow-[0px_8px_32px_rgba(0,0,0,0.08)] scale-105 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-secondary-container text-on-secondary-container font-label-sm px-md py-1 rounded-full uppercase tracking-wider">
+                        Terlaris
+                    </div>
+<div class="mb-lg pt-2">
+<div class="w-12 h-12 rounded-full bg-secondary-container/10 flex items-center justify-center mb-md text-secondary">
+<span class="material-symbols-outlined" data-icon="business_center">business_center</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-xs">Paket Bisnis</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Skalabilitas dan prioritas untuk performa bisnis optimal.</p>
+</div>
+<div class="mb-xl">
+<div class="flex items-baseline gap-xs mb-sm">
+<span class="font-display-lg text-display-lg text-primary">50</span>
+<span class="bg-secondary-container/20 text-secondary font-label-md px-sm py-1 rounded-full">Mbps</span>
+</div>
+<ul class="space-y-md">
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Prioritas Bandwidth</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Unlimited Tanpa Batas</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Dukungan Teknis 24/7</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">IP Statis (Opsional)</span>
+</li>
+</ul>
+</div>
+<a href="https://wa.me/6281515947597?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%20Bisnis%2050Mbps" target="_blank" class="mt-auto w-full py-md px-lg bg-secondary-container text-on-secondary-container rounded-lg font-label-md hover:bg-secondary-fixed-dim transition-colors block text-center">
+                        Pesan Sekarang
+                    </a>
+</div>
+<!-- Paket Warnet/Game -->
+<div class="bg-surface-container-lowest p-xl rounded-xl border border-outline-variant/30 flex flex-col shadow-[0px_4px_12px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_24px_rgba(0,30,64,0.1)] transition-all duration-300">
+<div class="mb-lg">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-md text-primary">
+<span class="material-symbols-outlined" data-icon="sports_esports">sports_esports</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-xs">Paket Warnet/Game</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Latensi rendah untuk pengalaman gaming kompetitif.</p>
+</div>
+<div class="mb-xl">
+<div class="flex items-baseline gap-xs mb-sm">
+<span class="font-display-lg text-display-lg text-primary">100</span>
+<span class="bg-secondary-container/20 text-secondary font-label-md px-sm py-1 rounded-full">Mbps</span>
+</div>
+<ul class="space-y-md">
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Low Latency Optimization</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Ultra-Fast Fiber Optic</span>
+</li>
+<li class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-body-lg" data-icon="check_circle">check_circle</span>
+<span class="font-body-md text-body-md">Unlimited Gaming Data</span>
+</li>
+</ul>
+</div>
+<a href="https://wa.me/6281515947597?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%20Warnet%20Game%20100Mbps" target="_blank" class="mt-auto w-full py-md px-lg bg-primary text-on-primary rounded-lg font-label-md hover:bg-primary-container transition-colors block text-center">
+                        Pesan Sekarang
+                    </a>
+</div>
+</div>
+</section>
+<!-- Comparison Feature Bento Grid -->
+<section class="py-xxl px-gutter max-w-container-max mx-auto bg-surface-container-low rounded-3xl mb-xxl">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary">Mengapa Memilih Evolution?</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md">
+<div class="md:col-span-2 bg-surface-container-lowest p-lg rounded-xl border border-outline-variant/20 flex flex-col gap-md">
+<span class="material-symbols-outlined text-secondary text-headline-lg" data-icon="speed">speed</span>
+<h4 class="font-headline-md text-headline-md">Kecepatan Simetris</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Nikmati kecepatan download dan upload yang seimbang, sangat penting untuk video conferencing dan live streaming berkualitas tinggi tanpa hambatan.</p>
+</div>
+<div class="bg-primary text-on-primary p-lg rounded-xl flex flex-col justify-between">
+<h4 class="font-headline-md text-headline-md mb-md">Fiber Optik 100%</h4>
+<span class="material-symbols-outlined text-primary-fixed text-display-lg" data-icon="cable">cable</span>
+</div>
+<div class="bg-surface-container-highest p-lg rounded-xl flex flex-col justify-between">
+<h4 class="font-headline-md text-headline-md text-primary mb-md">Lokal di Ngimbang</h4>
+<span class="material-symbols-outlined text-on-surface-variant text-display-lg" data-icon="location_on">location_on</span>
+</div>
+<div class="bg-surface-container-lowest p-lg rounded-xl border border-outline-variant/20 md:col-span-2">
+<div class="flex items-start gap-md">
+<div class="w-14 h-14 shrink-0 rounded-full bg-secondary-container/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="support_agent">support_agent</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary mb-xs">Bantuan Lokal 24 Jam</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Tim teknis kami berada di Ngimbang, memastikan penanganan masalah di lapangan lebih cepat dibandingkan penyedia layanan nasional.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-2 bg-primary-container text-on-primary-container p-lg rounded-xl overflow-hidden relative">
+<h4 class="font-headline-md text-headline-md mb-md">Stabilitas Tanpa Gangguan Cuaca</h4>
+<p class="font-body-md text-body-md opacity-80">Berbeda dengan sinyal nirkabel, teknologi kabel bawah tanah kami memastikan internet Anda tetap aktif meski hujan deras mengguyur.</p>
+<div class="absolute -bottom-4 -right-4 opacity-10">
+<span class="material-symbols-outlined !text-[120px]" data-icon="cloud_done">cloud_done</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-xxl px-gutter max-w-container-max mx-auto mb-xxl rounded-3xl bg-primary text-on-primary overflow-hidden relative">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20" data-alt="A futuristic network operations center with high-tech monitors and blue ambient lighting. Professional technicians are monitoring data flows on large holographic displays, creating a mood of reliability and technical excellence in a modern light-mode ISP environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcKRlj-DSPg8BgiomKiQNyweQDTRgTPR9JflfVAHo4gpiflhvt4dfoMBNCbvkTs7UMKIFMdnbNCA3W0Qr2kmh4L6c7pw5zSQSJgQwk6gfzzxmKBkqrQCRI6A0YeHtRRXeST-qjKS1FPksRdyxiIkFmmriV3wZxWd8qDs8pLGY5OcO37Uvh0uSyMw0ddy_DwQW2pzoGbxt-HlAr-_nGJxbH48ONs1esXzJeLbgPyWW3TuiSpt0Hj8aESpoRYDYHBg5wqWcxhGMBkPpZ"/>
+<div class="relative z-10 text-center py-xl">
+<h2 class="font-display-lg text-display-lg mb-md">Siap untuk Upgrade Koneksi Anda?</h2>
+<p class="font-body-lg text-body-lg mb-xl max-w-xl mx-auto opacity-90">Daftar sekarang dan nikmati gratis biaya instalasi untuk 50 pelanggan pertama bulan ini di wilayah Ngimbang.</p>
+<div class="flex flex-wrap justify-center gap-md">
+<a href="https://wa.me/6281515947597" target="_blank" class="bg-secondary-container text-on-secondary-container px-xxl py-md rounded-full font-label-md hover:scale-105 transition-transform inline-block">
+                        Hubungi WhatsApp Kami
+                    </a>
+<a href="contact.html" class="bg-on-primary text-primary px-xxl py-md rounded-full font-label-md hover:bg-primary-fixed transition-colors inline-block">
+                        Lihat Peta Jangkauan
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-surface-container w-full py-xl border-t border-outline-variant dark:border-outline">
+<div class="flex flex-col md:flex-row justify-between items-start gap-md px-gutter max-w-container-max mx-auto mb-lg">
+<div class="max-w-xs">
+<div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed mb-sm">Evolution Karya Lintas Data</div>
+<p class="font-body-md text-on-surface-variant">Solusi koneksi internet masa depan untuk wilayah Ngimbang. Berdedikasi melayani masyarakat dan bisnis lokal.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-2 gap-xl">
+<div>
+<h4 class="font-label-md text-primary mb-md">Layanan</h4>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="layanan.html">Internet Rumah</a></li>
+<li><a class="hover:text-primary transition-colors" href="layanan.html">Internet Bisnis</a></li>
+<li><a class="hover:text-primary transition-colors" href="layanan.html">Managed Services</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-primary mb-md">Perusahaan</h4>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="https://si-evo.id" target="_blank">si-evo.id</a></li>
+<li><a class="hover:text-primary transition-colors" href="about.html">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="visi.html">Visi Misi</a></li>
+<li><a class="hover:text-primary transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 pt-lg mt-lg">
+<div class="flex flex-col md:flex-row justify-between items-center gap-md px-gutter max-w-container-max mx-auto">
+<p class="font-body-md text-on-surface-variant">© 2024 PT Evolution Karya Lintas Data Cabang Ngimbang. All Rights Reserved.</p>
+<div class="flex gap-lg">
+<a class="text-on-surface-variant hover:text-primary transition-all duration-200" href="https://si-evo.id" target="_blank"><span class="material-symbols-outlined">language</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-200" href="mailto:ngimbang@si-evo.id"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-200" href="https://wa.me/6281515947597" target="_blank"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+</div>
+</footer>
+<script src="script.js"></script>
+</body></html>

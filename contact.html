@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - Evolution Karya Lintas Data</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#43474f",
+                        "primary-fixed": "#d5e3ff",
+                        "surface": "#fcf9f8",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "primary": "#001e40",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e5e2e1",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#fd8b00",
+                        "on-secondary-container": "#603100",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-container": "#f0eded",
+                        "surface-tint": "#3a5f94",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-dim": "#dcd9d9",
+                        "on-tertiary-fixed": "#410001",
+                        "surface-variant": "#e5e2e1",
+                        "on-background": "#1c1b1b",
+                        "secondary-fixed-dim": "#ffb77d",
+                        "on-primary-container": "#799dd6",
+                        "secondary-fixed": "#ffdcc3",
+                        "primary-container": "#003366",
+                        "primary-fixed-dim": "#a7c8ff",
+                        "surface-bright": "#fcf9f8",
+                        "outline": "#737780",
+                        "tertiary-container": "#6e0003",
+                        "tertiary": "#460001",
+                        "on-secondary-fixed": "#2f1500",
+                        "on-tertiary-container": "#ff6d5d",
+                        "inverse-primary": "#a7c8ff",
+                        "secondary": "#904d00",
+                        "inverse-surface": "#313030",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#1c1b1b",
+                        "on-primary-fixed-variant": "#1f477b",
+                        "tertiary-fixed": "#ffdad5",
+                        "on-primary-fixed": "#001b3c",
+                        "on-tertiary-fixed-variant": "#930006",
+                        "outline-variant": "#c3c6d1",
+                        "tertiary-fixed-dim": "#ffb4aa",
+                        "background": "#fcf9f8",
+                        "on-secondary-fixed-variant": "#6e3900",
+                        "surface-container-high": "#eae7e7",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "40px",
+                        "container-max": "1280px",
+                        "xxl": "64px",
+                        "gutter": "24px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "unit": "4px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Space Grotesk"],
+                        "display-lg": ["Space Grotesk"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Space Grotesk"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/90 backdrop-blur-md dark:bg-surface-dim/90 border-b border-outline-variant/30 dark:border-outline/20 shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-sm">
+<img alt="Evolution Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAICw4FKTmCqfvwuT4Am9bJrejW1FO0FSIrrrirYQ6lWwiNdi19PwC7zIZMSKmVp_9b_HzGWpigSUbLWi9kbhP4GQEbQvMUbIG-Z7z4oDFK6y9opBKQfAIsBaBJA2cWg3NeQhlkwubkPxceSrMySNgenJmbUDtxaQy3a8Olc6QmQQhTKnDwarRyNlUbbAiECxhMITuaWheI29TtWA_Tl6Vpmg5fMo1JM2_Mdyzp-aSvYDQnRUMLZg80TsgpdCC4y3fKYoOLY4ggSQCZ"/>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Evolution</span>
+</div>
+<div class="hidden md:flex gap-lg items-center font-body-md text-body-md tracking-tight">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="about.html">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="visi.html">Visi Misi</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-medium hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="layanan.html">Services</a>
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-secondary-container pb-1 hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-sm">
+<a href="https://wa.me/6281515947597" target="_blank" class="hidden md:inline-block bg-secondary-container text-on-secondary-container px-lg py-sm rounded-full font-label-md hover:scale-95 transition-all duration-200 shadow-md">
+                Order Now
+            </a>
+<button id="hamburger-btn" class="hamburger-btn md:hidden" aria-label="Menu">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Mobile Menu -->
+<div id="mobile-nav" class="mobile-nav">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="visi.html">Visi Misi</a>
+<a href="layanan.html">Services</a>
+<a href="contact.html" class="mobile-active">Contact</a>
+<a href="https://wa.me/6281515947597" target="_blank" class="mobile-cta">Order Now</a>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="relative">
+<!-- Background Pattern -->
+<div class="absolute inset-0 pattern-bg pointer-events-none -z-10"></div>
+<!-- Hero / Section Header -->
+<section class="pt-xxl pb-xl px-gutter max-w-container-max mx-auto text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-md">Hubungi Kami</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Solusi internet cepat dan terpercaya untuk wilayah Ngimbang dan sekitarnya. Kami siap membantu menghubungkan Anda dengan dunia.
+            </p>
+</section>
+<!-- Contact Section Grid -->
+<section class="pb-xxl px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Left: Contact Form Card -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-xl rounded-xl shadow-[0px_4px_12px_rgba(0,0,0,0.05)] border border-outline-variant/20">
+<h2 class="font-headline-md text-headline-md text-primary mb-xl">Kirim Pesan</h2>
+<form action="#" class="space-y-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface" for="name">Nama Lengkap</label>
+<input class="w-full p-md bg-surface-container-low border border-outline-variant rounded-lg focus:border-primary-container focus:ring-2 focus:ring-primary-fixed outline-none transition-all duration-200" id="name" name="name" placeholder="John Doe" type="text"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface" for="email">Email Aktif</label>
+<input class="w-full p-md bg-surface-container-low border border-outline-variant rounded-lg focus:border-primary-container focus:ring-2 focus:ring-primary-fixed outline-none transition-all duration-200" id="email" name="email" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-on-surface" for="message">Pesan Anda</label>
+<textarea class="w-full p-md bg-surface-container-low border border-outline-variant rounded-lg focus:border-primary-container focus:ring-2 focus:ring-primary-fixed outline-none transition-all duration-200" id="message" name="message" placeholder="Tuliskan kebutuhan atau pertanyaan Anda di sini..." rows="5"></textarea>
+</div>
+<a href="https://wa.me/6281515947597" target="_blank" class="w-full md:w-auto bg-primary text-on-primary px-xxl py-md rounded-lg font-label-md shadow-md hover:bg-primary-container transition-all active:scale-[0.98] inline-block text-center">
+                            Kirim Pesan via WhatsApp
+                        </a>
+</form>
+</div>
+<!-- Right: Branch Info & Map -->
+<div class="lg:col-span-5 flex flex-col gap-lg">
+<!-- Branch Info Card -->
+<div class="bg-primary text-on-primary p-xl rounded-xl shadow-lg relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="font-headline-md text-headline-md mb-xl">Info Cabang Ngimbang</h2>
+<ul class="space-y-xl">
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary-fixed">location_on</span>
+<div>
+<p class="font-label-md">Alamat Lengkap</p>
+<p class="font-body-md opacity-90">Jl. Raya Ngimbang No. 123, Ngimbang, Kec. Ngimbang, Kabupaten Lamongan, Jawa Timur 62273</p>
+</div>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary-fixed">call</span>
+<div>
+<p class="font-label-md">WhatsApp Operasional</p>
+<p class="font-body-md opacity-90">+62 815-1594-7597</p>
+</div>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary-fixed">mail</span>
+<div>
+<p class="font-label-md">Email Support</p>
+<p class="font-body-md opacity-90">ngimbang@si-evo.id</p>
+</div>
+</li>
+</ul>
+<hr class="my-xl border-on-primary/10"/>
+<!-- Social Media Integration -->
+<div class="flex items-center gap-md">
+<p class="font-label-md mr-sm">Ikuti Kami:</p>
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-on-primary/10 hover:bg-secondary-container transition-colors" href="https://wa.me/6281515947597" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-on-primary/10 hover:bg-secondary-container transition-colors" href="mailto:ngimbang@si-evo.id">
+<span class="material-symbols-outlined">mail</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-on-primary/10 hover:bg-secondary-container transition-colors" href="https://wa.me/6281515947597" target="_blank">
+<span class="material-symbols-outlined">call</span>
+</a>
+</div>
+</div>
+<!-- Abstract Tech Background Detail -->
+<div class="absolute -bottom-10 -right-10 w-40 h-40 bg-secondary-container opacity-10 rounded-full blur-3xl"></div>
+</div>
+<!-- Map Placeholder / Interactive Area -->
+<div class="flex-grow min-h-[300px] bg-surface-container rounded-xl overflow-hidden shadow-sm relative group">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A high-angle bird's eye view of a lush green agricultural landscape in East Java near Lamongan, showing a network of rural roads and small town clusters. The lighting is warm and golden during late afternoon, creating a serene and connected atmosphere. The visual style is crisp and professional, reflecting the reliable network infrastructure of a modern ISP." data-location="Ngimbang, Lamongan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN4GwVQxZPNjC0LbayPitgQRuEVwYaHPCjSOmQ6r07Y0qO3y3J1m9R4nSjLsNWKyrfowagkC-dMm8vybQ9Wfm1zM3Zl3A0fEIuaIU_kIqqZPHiIdxFRenhVQHyyKEIhAPNo34MxO-yb36dGBe4mwu8MQr2HcGKUzKEAFS8f02bmXPcSktZb3yDxJ12idM8X4Lra2_EwE54c0vaFKiQTJ6V8smL_QBGIc19CbnbL9Av82msXFqc8Zt9LvY1cZWRGyQ91FK9dJMnpH7v"/>
+<div class="absolute inset-0 bg-primary/20 flex flex-col items-center justify-center text-on-primary p-lg text-center backdrop-blur-[2px] group-hover:backdrop-blur-0 transition-all">
+<span class="material-symbols-outlined text-[48px] mb-md" data-weight="fill">map</span>
+<h3 class="font-headline-md mb-xs">Lokasi Kami</h3>
+<p class="font-label-sm">Klik untuk membuka di Google Maps</p>
+</div>
+<a class="absolute inset-0 z-20" href="https://maps.google.com/?q=Ngimbang,Lamongan" target="_blank"></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats / Assurance Section (Bento Inspired) -->
+<section class="pb-xxl px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="bg-surface-container-low p-lg rounded-xl flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-secondary-container/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">speed</span>
+</div>
+<div>
+<p class="font-headline-md text-primary">Ultra Fast</p>
+<p class="font-body-md text-on-surface-variant">Koneksi serat optik 1Gbps</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-lg rounded-xl flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-secondary-container/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<div>
+<p class="font-headline-md text-primary">24/7 Support</p>
+<p class="font-body-md text-on-surface-variant">Tim teknis siap 24 jam</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-lg rounded-xl flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-secondary-container/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<p class="font-headline-md text-primary">Stable Link</p>
+<p class="font-body-md text-on-surface-variant">Uptime 99.9% garansi</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-surface-container w-full py-xl border-t border-outline-variant dark:border-outline">
+<div class="flex flex-col md:flex-row justify-between items-start gap-md px-gutter max-w-container-max mx-auto mb-lg">
+<div class="max-w-xs">
+<div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed mb-sm">Evolution Karya Lintas Data</div>
+<p class="font-body-md text-on-surface-variant">Solusi koneksi internet masa depan untuk wilayah Ngimbang. Berdedikasi melayani masyarakat dan bisnis lokal.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-2 gap-xl">
+<div>
+<h4 class="font-label-md text-primary mb-md">Layanan</h4>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="layanan.html">Internet Rumah</a></li>
+<li><a class="hover:text-primary transition-colors" href="layanan.html">Internet Bisnis</a></li>
+<li><a class="hover:text-primary transition-colors" href="layanan.html">Managed Services</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-primary mb-md">Perusahaan</h4>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="https://si-evo.id" target="_blank">si-evo.id</a></li>
+<li><a class="hover:text-primary transition-colors" href="about.html">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="visi.html">Visi Misi</a></li>
+<li><a class="hover:text-primary transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 pt-lg mt-lg">
+<div class="flex flex-col md:flex-row justify-between items-center gap-md px-gutter max-w-container-max mx-auto">
+<p class="font-body-md text-on-surface-variant">© 2024 PT Evolution Karya Lintas Data Cabang Ngimbang. All Rights Reserved.</p>
+<div class="flex gap-lg">
+<a class="text-on-surface-variant hover:text-primary transition-all duration-200" href="https://si-evo.id" target="_blank"><span class="material-symbols-outlined">language</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-200" href="mailto:ngimbang@si-evo.id"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-200" href="https://wa.me/6281515947597" target="_blank"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+</div>
+</footer>
+<script src="script.js"></script>
+</body></html>
